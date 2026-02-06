@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İbrahim Altun | Sanat Portfolyosu</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fafafa;
+            color: #1a1a1a;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* PDF Yazdırma Ayarları */
+        @media print {
+            @page {
+                size: A4 portrait;
+                margin: 0;
+            }
+            body {
+                background-color: #fff !important;
+            }
+            header, footer, .no-print {
+                display: none !important;
+            }
+            .page-break {
+                page-break-after: always;
+                height: 100vh;
+                width: 100vw;
+                display: flex !important;
+                flex-direction: column !important;
+                justify-content: center !important;
+                align-items: center !important;
+                position: relative;
+                margin: 0 !important;
+                padding: 0 !important;
+            }
+            .artwork-img {
+                max-height: 75vh !important;
+                max-width: 85vw !important;
+                object-fit: contain;
+                margin-bottom: 20px;
+            }
+            .label-section {
+                text-align: center;
+            }
+        }
+
+        /* Ekran Görünümü */
+        .artwork-card {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 4rem 2rem;
+            border-bottom: 1px solid #eee;
+        }
+
+        .artwork-img {
+            max-width: 100%;
+            max-height: 75vh;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.06);
+            background-color: white;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="antialiased text-gray-900">
+
+    <!-- Navigasyon -->
+    <header class="fixed top-0 left-0 w-full bg-white/95 backdrop-blur-sm z-50 border-b border-gray-100 no-print">
+        <nav class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-xl font-semibold tracking-tighter">İBRAHİM ALTUN</h1>
+            <div class="space-x-8 text-xs font-bold uppercase tracking-widest flex items-center">
+                <a href="#eserler" class="hover:text-gray-400 transition">Eserler</a>
+                <a href="#hakkinda" class="hover:text-gray-400 transition">Biyografi</a>
+                <a href="#iletisim" class="hover:text-gray-400 transition">İletişim</a>
+                <button onclick="window.focus(); window.print();" class="bg-black text-white px-5 py-2 rounded-full hover:bg-gray-800 transition transform active:scale-95 ml-4">PDF Al</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Eserler Listesi -->
+        <section id="eserler" class="no-print-top">
+            <div id="gallery">
+                <!-- JS ile dolacak -->
+            </div>
+        </section>
+
+        <!-- Biyografi -->
+        <section id="hakkinda" class="max-w-4xl mx-auto px-6 py-32 no-print border-t border-gray-100">
+            <h2 class="text-3xl font-light mb-12 tracking-tight text-center italic border-b border-black inline-block mx-auto w-full pb-4">İbrahim Altun</h2>
+            <div class="text-gray-700 leading-relaxed text-md space-y-6 font-light text-justify">
+                <p>
+                    <strong class="font-semibold text-black underline">İbrahim Altun</strong>, 30 Temmuz 1969'da doğdu. 1991 yılında Ankara Üniversitesi Japon Dili ve Edebiyatı Bölümü'nden mezun oldu. Üniversite eğitiminin ardından Japonca çevirmenliği yaparak ve edebiyat dünyasına adım atarak kariyerine devam etti.
+                </p>
+                <p>
+                    1996 ile 2010 yılları arasında Türkiye'de altı romanı yayımlandı. Bu eserler sırasıyla; 1996'da "Mimarın Odası", 1998'de "Romantik Salgın" (İngilizce, Arnavutça ve Romence dillerinde de yayımlandı), 2000'de "Günahsız", 2004'te "Sıcak" (2008 yılında filme uyarlandı), 2008'de "Sürtük ve Kalpazan", ve 2010'da "Üç Kırık Kalp".
+                </p>
+                <p>
+                    Edebiyatın yanı sıra televizyon dizisi senaryoları da kaleme aldı. Bunlar arasında 2013 yılında KANAL D için yazdığı "KAYIP" TV Dizi Senaryo, 2018 yılında STAR TV için yazdığı "ÇEMBER" Polisye Dizi Senaryosu (1. sezon, 10 bölüm), 2020 yılında HBO için kaleme aldığı "ALYA" Dijital Dizi Senaryosu (6 bölüm), ve 2021 yılında KANAL D için yazdığı "ÇEMBER" Polisye Dizi Senaryosu (2. sezon) yer almaktadır.
+                </p>
+                <p>
+                    Çocukluk yıllarından tutkuyla devam ettirdiği resim çalışmalarına bir süre ara veren sanatçının 2015 yılındaki Endonezya seyahati hayatında yeni bir dönem açtı. Uzun bir aradan sonra bu ülkede resim yapmaya yeniden başladı. 2018 yılında Ankara'da, A.Ü.-Asya Pasifik Çalışmaları ve Uygulama ve Araştırma Merkezi (APAM), Endonezya Büyükelçiliği ve ANKÜSEV'in desteğiyle "GRAND INDONESIA" temalı ilk kişisel resim sergisini açtı. 2018 yılından itibaren resim çalışmalarını aralıksız sürdürmektedir.
+                </p>
+                <p>
+                    İAF, 2022 yılında ARTCONTACT, BODRUM SANAT FUARI I. ETAP ve BODRUM SANAT FUARI II. ETAP gibi etkinliklerde eserleri sergilendi. GALA SANAT GALERİSİ ile iş birliği içinde, 2022 yılında 23 Nisan Ulusal Egemenlik ve Çocuk Bayramı'na ithafen "BİR ODA DOLUSU ÇOCUK" adlı ikinci kişisel sergisini açtı. İbrahim Altun, kolaj ve karışık teknik kullandığı resim çalışmalarını, 2024 yılında Paris Art Week kapsamında sergilemiş, ses getiren bu çalışmalarında kimlik, bellek, kültürel katmanlar ve tarihsel imgeleri yeniden kurgulamıştır. Sanatçının eserlerini, devam eden resim sergilerinden takip edebilirsiniz.
+                </p>
+            </div>
+        </section>
+
+        <!-- İletişim -->
+        <section id="iletisim" class="max-w-3xl mx-auto px-6 py-20 no-print border-t border-gray-100 bg-white shadow-sm rounded-xl mb-20">
+            <h2 class="text-2xl font-semibold mb-12 text-center tracking-widest uppercase text-gray-400 text-sm">İletişim</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 text-center">
+                <div>
+                    <p class="text-[10px] uppercase text-gray-400 font-bold mb-3 tracking-[0.3em]">E-Posta</p>
+                    <a href="mailto:altun.altuni@gmail.com" class="text-lg hover:text-gray-500 transition">altun.altuni@gmail.com</a>
+                </div>
+                <div>
+                    <p class="text-[10px] uppercase text-gray-400 font-bold mb-3 tracking-[0.3em]">Instagram</p>
+                    <a href="https://www.instagram.com/papermanart01?igsh=Y2Jyajg1Y2JvNHc2" target="_blank" class="text-lg hover:text-gray-500 transition">@papermanart01</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-12 text-center text-gray-400 text-[10px] uppercase tracking-[0.2em] no-print border-t border-gray-50">
+        © <script>document.write(new Date().getFullYear())</script> İbrahim Altun • Sanat Portfolyosu
+    </footer>
+
+    <script>
+        const artworks = [
+            { size: "100x70", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/100.70.insan.jpg" },
+            { size: "100x70", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/100.70.kadin.jpg" },
+            { size: "100x70", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/100.70.sultan.2.jpg" },
+            { size: "100x70", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/100.70.sultan1.jpg" },
+            { size: "35x45", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/35.45.cin.jpg" },
+            { size: "35x45", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/35.45.frida.jpg" },
+            { size: "35x45", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/35.45.kadin.1.jpg" },
+            { size: "35x45", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/35.45.kadin.jpg" },
+            { size: "35x45", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/35.45.kiz.jpg" },
+            { size: "35x45", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/35.45.mavi.jpg" },
+            { size: "35x45", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/35.45.resim.jpg" },
+            { size: "40x100", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/40.100.adam.jpg" },
+            { size: "40x100", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/40.100.aile.jpg" },
+            { size: "40x100", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/40.100.cocuk.jpg" },
+            { size: "40x100", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/40.100.dorian.jpg" },
+            { size: "40x100", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/40.100.melek.jpg" },
+            { size: "40x50", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/40.50.dans.jpg" },
+            { size: "40x50", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/40.50.japon.1.jpg" },
+            { size: "40x50", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/40.50.japon.4.jpg" },
+            { size: "40x50", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/40.50.japon.jpg" },
+            { size: "40x50", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/40.50.japon3.jpg" },
+            { size: "40x50", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/40.50.meryem.jpeg" },
+            { size: "40x50", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/40.50.ney.jpeg" },
+            { size: "40x50", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/40.50.prenses.jpg" },
+            { size: "40x60", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/40.60.ikizler.jpg" },
+            { size: "40x60", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/40.60.kadin.jpg" },
+            { size: "40x60", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/40.60.kiz.jpg" },
+            { size: "40x60", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/40.60.prenses.jpg" },
+            { size: "50x50", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/50.50.balik.jpg" },
+            { size: "50x50", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/50.50.bebek.jpg" },
+            { size: "50x50", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/50.50.buda.jpg" },
+            { size: "50x50", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/50.50.kader.jpg" },
+            { size: "50x50", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/50.50.sevdim.jpg" },
+            { size: "50x50", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/50.50.zenne.jpg" },
+            { size: "50x70", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/50.70.guru.jpg" },
+            { size: "50x70", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/50.70.ikizler.jpg" },
+            { size: "50x70", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/50.70.japon.jpg" },
+            { size: "50x70", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/50.70.kadin.1.jpg" },
+            { size: "50x70", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/50.70.kadin.2.jpg" },
+            { size: "50x70", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/50.70.masa.jpg" },
+            { size: "50x70", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/50.70.sultan.jpg" },
+            { size: "50x70", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/50.70.van.jpg" },
+            { size: "60x40", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/60.40.kirmizi.jpg" },
+            { size: "60x60", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/60.60.sag.jpg" },
+            { size: "60x60", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/60.60.sol.jpg" },
+            { size: "70x100", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/70.100.dans.jpg" },
+            { size: "70x100", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/70.100.insan.jpg" },
+            { size: "70x100", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/70.100.mehmet.jpg" },
+            { size: "70x100", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/70.100.ruh.jpg" },
+            { size: "80x120", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/80.120.grup.jpg" },
+            { size: "80x120", url: "https://raw.githubusercontent.com/algoritmikruya/ibrahim/refs/heads/main/80.120.kadin.jpg" }
+        ];
+
+        const gallery = document.getElementById('gallery');
+
+        artworks.forEach((art) => {
+            const div = document.createElement('div');
+            div.className = 'page-break artwork-card';
+            div.innerHTML = `
+                <img src="${art.url}" class="artwork-img" alt="İbrahim Altun" loading="lazy">
+                <div class="label-section mt-10 text-center">
+                    <p class="text-xl font-light tracking-[0.2em] text-gray-800 border-b border-gray-100 inline-block px-4 pb-2">${art.size}</p>
+                    <p class="text-sm text-gray-400 mt-3 font-light italic">Tuval üzerine karışık teknik</p>
+                </div>
+            `;
+            gallery.appendChild(div);
+        });
+    </script>
+</body>
+</html>
